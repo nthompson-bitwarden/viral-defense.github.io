@@ -1,1 +1,2 @@
-# viral-defense.github.io
+Viral Defense
+[Privacy Policy](./privacy-policy.html)
